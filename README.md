@@ -1,12 +1,18 @@
 # Il leone e le spezie
 
+## [Gioca online su GitHub Pages](https://antoniorasulo89.github.io/il-leone-e-le-spezie/)
+
+Apri il link dal telefono, dal tablet o dal computer e seleziona **Inizia l’avventura**. Puoi condividere questo indirizzo con la classe.
+
+https://antoniorasulo89.github.io/il-leone-e-le-spezie/
+
 Venezia, 1492. Hai sedici anni, una lettera sigillata e un incarico di tuo zio Alvise. Ad Alessandria d’Egitto devi comprare cinque sacchi di pepe. Al momento di caricarli, però, due ricevute indicano pesi diversi. Dove sono finite dieci libbre di pepe?
 
 Un libro-game di storia per la seconda superiore. Ogni partita attraversa 12 delle 15 scene illustrate e porta a uno dei 4 finali. Le scelte riguardano rotte, istituzioni veneziane, scambi commerciali e contabilità.
 
-## Come giocare
+## Come giocare offline
 
-1. Apri [Il_leone_e_le_spezie.html](./Il_leone_e_le_spezie.html) e scegli **Download raw file** per scaricarlo.
+1. Apri [index.html](./index.html) e scegli **Download raw file** per scaricarlo.
 2. Apri il file scaricato nel browser e scegli **Inizia l’avventura**. Il gioco funziona anche offline, senza installazioni.
 3. Consulta **Diario** e **Mappa** quando vuoi. Alla fine puoi stampare il riepilogo o salvarlo in PDF.
 
