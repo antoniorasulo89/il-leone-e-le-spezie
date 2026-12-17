@@ -8,6 +8,12 @@ Apri il gioco su telefono, tablet o computer e seleziona **Inizia l’avventura*
 
 https://antoniorasulo89.github.io/il-leone-e-le-spezie/
 
+### [Gioca a La rotta del pepe · Avventura 2D](https://antoniorasulo89.github.io/il-leone-e-le-spezie/avventura/)
+
+La stessa storia diventa un videogioco esplorabile. Nei panni di Nicolò puoi camminare per Rialto e Alessandria, controllare le monete, bilanciare la stiva e guidare la galea. Le tue scelte commerciali e la fiducia dei mercanti determinano il finale.
+
+Tocca un personaggio per raggiungerlo o usa le frecce e il tasto **E**. Su smartphone trascina la piazza per guardarti attorno. Per giocare offline scarica [avventura/index.html](./avventura/index.html) con **Download raw file**.
+
 ## Prompt di esempio
 
 Copia il testo qui sotto, sostituisci le due parti tra parentesi quadre e incollalo in un assistente IA che possa generare codice HTML.
